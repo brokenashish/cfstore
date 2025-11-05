@@ -1,0 +1,29 @@
+{
+  "name": "cfstore",
+  "version": "1.0.0",
+  "description": "Cloudflare Worker with R2 storage and semantic search via Durable Objects",
+  "main": "src/worker.ts",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "build:ui": "cd ui && npm install && npm run build",
+    "build": "npm run build:ui"
+  },
+  "keywords": [
+    "cloudflare",
+    "workers",
+    "r2",
+    "durable-objects",
+    "semantic-search"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@cloudflare/workers-types": "^4.20241022.0",
+    "wrangler": "^3.80.0",
+    "typescript": "^5.3.3"
+  },
+  "dependencies": {
+    "@cloudflare/ai": "^1.0.59"
+  }
+}
